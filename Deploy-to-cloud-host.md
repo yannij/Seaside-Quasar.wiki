@@ -1,0 +1,2 @@
+# Overview
+A procedure to deploy and monitor a Seaside/Pharo based web application is described. Other options are possible, but the chosen set up consists of the following. On a Debian 12 Linux machine, multiple backend Seaside/Pharo images listen on different portno’s. An haproxy is used to spread connections across the backend servers. Ansible and cron is used to monitor the backend server status and restart them as necessary. Ansible is also used to update to a new Pharo image when required. Grafana and InfluxDB provide a dashboard view of system status.
