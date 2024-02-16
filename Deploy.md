@@ -1,4 +1,4 @@
-## Deploy many images behind haproxy
+## How to use haproxy stick-table for Seaside session (i.e. _s)
 
 From Discord/Pharo/Seaside (Jan 7, 2023)...
 
