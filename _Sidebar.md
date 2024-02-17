@@ -3,3 +3,6 @@
   - [[Add haproxy]]
   - [[Add Ansible]]
   - [[Add Grafana/InfluxDB]]
+- Other pages
+  - [[haproxy stick-table]]
+  - [[Seaside Core]]
