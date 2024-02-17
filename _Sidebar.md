@@ -1,4 +1,5 @@
-- [[Deploy to cloud host]]
+- Deploy to cloud host
+  - [[Deploy to cloud host]]
   - [[Add Seaside/Pharo]]
   - [[Add haproxy]]
   - [[Add Ansible]]
