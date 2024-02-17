@@ -3,8 +3,14 @@ A procedure to deploy and monitor a Seaside/Pharo based web application is descr
 
 # Pod Functions
 For discussions purposes, here, the term “pod” will refer a deployment of one shard of an application. The full application might consist of multiple shards, deployed in different data centres that are geographically dispersed. The possible pod functions are:
+* control
 * app worker
 * haproxy
-* control
 * monitor
+
 All of the functions can be installed on a single machine, if desirable.
+
+## Function: control
+## Function: app worker
+## Function: haproxy
+## Function: monitor
