@@ -1,5 +1,6 @@
 - Deploy to cloud host
   - [[Deploy Overview]]
+  - [[Add Debian Linux]]
   - [[Add Seaside/Pharo]]
   - [[Add haproxy]]
   - [[Add Ansible]]
