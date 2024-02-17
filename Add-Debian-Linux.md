@@ -1,1 +1,16 @@
-placeholder
+## Allocate a new host machine
+…depends on hosting service
+
+## Add users
+Create a shared operator account: app, with no login. All application files are owned by this shared account. Files and directories allow group read/write.
+
+Create developer/operator accounts: dev1, with SSH only login (i.e. no password login), and with “sudo” permission.
+
+## Code
+    adduser app
+    adduser dev1
+    usermod -a -G app dev1
+    usermod -a -G sudo dev1
+    cp -pr .ssh /home/dev1
+    chown -R dev1:dev1 /home/dev1/.ssh
+    … more steps to turn off password login
