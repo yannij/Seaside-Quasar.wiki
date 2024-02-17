@@ -6,7 +6,8 @@ Create a shared operator account: app, with no login. All application files are 
 
 Create developer/operator accounts: dev1, etc. These accounts use SSH only login (i.e. no password login), and have “sudo” permission.
 
-## Code
+## Commands
+    sudo apt update && sudo apt -y upgrade
     adduser app
     adduser dev1
     usermod -a -G app dev1
