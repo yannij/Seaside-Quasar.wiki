@@ -3,6 +3,7 @@
   - [[Add Debian Linux]]
   - [[Add Seaside/Pharo]]
   - [[Add haproxy]]
+  - [[Add letsencrypt]]
   - [[Add Ansible]]
   - [[Add Grafana/InfluxDB]]
 - Other pages
