@@ -4,5 +4,5 @@
   - [[Add Ansible]]
   - [[Add Grafana/InfluxDB]]
 - Other pages
-  - [[haproxy stick\-table]]
+  - [[haproxy sticktable]]
   - [[Seaside Core]]
