@@ -1,12 +1,12 @@
 ## Allocate a new host machine
 …depends on hosting service
 
-## Add users
+## Set up users
 Create a shared operator account: app, with no login. All application files are owned by this shared account. Files and directories allow group read/write.
 
 Create developer/operator accounts: dev1, etc. These accounts use SSH only login (i.e. no password login), and have “sudo” permission.
 
-## Commands
+### Commands
     sudo apt update && sudo apt -y upgrade
     adduser app
     adduser dev1
