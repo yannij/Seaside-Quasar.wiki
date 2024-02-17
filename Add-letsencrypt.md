@@ -4,12 +4,11 @@ Only the control machine needs Let’s Encrypt installed. The haproxy machine on
     sudo apt install curl jq certbot
 
 ## Configure
-Replace <your-domain> with your domain name.
+Replace \<your-domain\> with your domain name.
 
-    sudo certbot certonly --manual --preferred-challenges=dns --manual-auth-hook /usr/local/bin/certbot-hetzner-auth.sh --manual-cleanup-hook /usr/local/bin/certbot-hetzner-cleanup.sh -d <your-domain> -d *.<your-domain>
-
-Log
-
-    Successfully received certificate.
-    Certificate is saved at: /etc/letsencrypt/live/<your-domain>/fullchain.pem
-    Key is saved at:         /etc/letsencrypt/live/<your-domain>/privkey.pem
+    DOMAIN=<your-domain>
+    sudo certbot certonly --manual --preferred-challenges=dns --manual-auth-hook /usr/local/bin/certbot-hetzner-auth.sh --manual-cleanup-hook /usr/local/bin/certbot-hetzner-cleanup.sh -d $DOMAIN -d *.$DOMAIN
+    sudo mkdir /etc/haproxy/letsencrypt
+    sudo cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/letsencrypt/live/$DOMAIN/privkey.pem > /etc/haproxy/letsencrypt/$DOMAIN.pem
+    sudo chmod go-rwx /etc/haproxy/letsencrypt/$DOMAIN.pem
+    sudo systemctl restart haproxy
