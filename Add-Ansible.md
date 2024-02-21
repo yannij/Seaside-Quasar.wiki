@@ -9,7 +9,12 @@
     which ansible
     sudo su - ansible
     sudo su - app
-    $ set web servers
+    # set web servers
     vi /etc/ansible/hosts
     sudo su - app
     ansible all -m ping
+    # set up SSH for app user (ansible uses ssh)
+    cd ~app
+    ssh-keygen -b 4096
+    ssh-copy-id app@host
+    ssh host
