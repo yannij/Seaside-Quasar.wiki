@@ -14,4 +14,7 @@ Create developer/operator accounts: dev1, etc. These accounts use SSH only login
     usermod -a -G sudo dev1
     cp -pr .ssh /home/dev1
     chown -R dev1:dev1 /home/dev1/.ssh
-    … more steps to turn off password login
+    # … more steps to turn off password login
+    # As app user…
+    ssh-keygen -b 4096
+    ssh-copy-id user@host
