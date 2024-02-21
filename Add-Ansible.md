@@ -9,4 +9,7 @@
     which ansible
     sudo su - ansible
     sudo su - app
-    cat /etc/ansible/hosts 
+    $ set web servers
+    vi /etc/ansible/hosts
+    sudo su - app
+    ansible all -m ping
