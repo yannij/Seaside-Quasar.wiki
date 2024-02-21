@@ -5,7 +5,8 @@
   - [[Add haproxy]]
   - [[Add letsencrypt]]
   - [[Add Ansible]]
-  - [[Add Grafana/InfluxDB]]
+  - [[Add InfluxDB]]
+  - [[Add Grafana]]
 - Other pages
   - [[haproxy sticktable]]
   - [[Seaside Core]]
