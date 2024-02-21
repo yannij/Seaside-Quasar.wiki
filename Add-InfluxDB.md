@@ -21,3 +21,9 @@
 
     export IFHOST=http://localhost:8086
     influx bucket create --host $IFHOST -o ZTI -t $IFTOK —name test1
+
+## Links
+    https://techviewleo.com/install-influxdb-2-and-telegraf-on-debian/
+    Following for Debian 10/11:
+        https://computingforgeeks.com/how-to-install-influxdb-on-debian-linux/
+
