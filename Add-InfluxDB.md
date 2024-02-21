@@ -7,7 +7,12 @@
     sudo add-apt-repository "deb https://repos.influxdata.com/debian stable main"
     sudo echo 'deb [signed-by=/etc/apt/trusted.gpg.d/influxdata.gpg] https://repos.influxdata.com/debian stable main' | sudo tee /etc/apt/sources.list.d/influxdata.list
     sudo apt update && sudo apt install influxdb2
+    sudo systemctl start influxdb && sudo systemctl enable influxdb
+    sudo systemctl status influxdb
+    influx user list
+    sudo influx setup
     sudo apt install influxdb2-client
+
 
 ## Configure
     sudo influx auth create   --org ZTI   --operator
