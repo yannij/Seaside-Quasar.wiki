@@ -8,9 +8,9 @@
     sudo apt update && sudo apt install influxdb2
     sudo systemctl start influxdb && sudo systemctl enable influxdb
     sudo systemctl status influxdb
+    sudo apt install influxdb2-client
     influx user list
     sudo influx setup
-    sudo apt install influxdb2-client
 
 ## Configure
     sudo influx auth create   --org ZTI   --operator
