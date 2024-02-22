@@ -17,7 +17,7 @@
 
 ## Hints
     export IFHOST=http://localhost:8086
-    influx bucket create --host $IFHOST -o $IFORG -t $IFTOK —name test1
+    influx bucket create --host $IFHOST -o $IFORG -t $IFTOK --name test1
 
 ## Links
     https://docs.influxdata.com/influxdb/cloud/get-started/setup/?t=influx+CLI
