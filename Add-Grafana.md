@@ -1,6 +1,20 @@
 ## Install
-
     sudo apt install -y gnupg2 curl software-properties-common
     sudo curl -fsSL https://packages.grafana.com/gpg.key | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/grafana.gpg
     sudo add-apt-repository "deb https://packages.grafana.com/oss/deb stable main"
     sudo apt update && sudo apt -y install grafana
+
+## Configure
+    systemctl status grafana-server
+    systemctl start grafana-server
+    systemctl status grafana-server
+    systemctl enable grafana-server
+
+    $ vi /etc/grafana/grafana.ini
+    root:/etc/grafana# diff grafana.ini grafana.ini-orig 
+    49d48
+    < domain = jotz.me
+    58d56
+    < root_url = %(protocol)s://%(domain)s:%(http_port)s/grafana
+    62d59
+    < serve_from_sub_path = true
