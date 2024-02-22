@@ -13,11 +13,11 @@
     sudo influx setup
 
 ## Configure
-    sudo influx auth create   --org ZTI   --operator
+    sudo influx auth create   --org $IFORG   --operator
 
 ## Hints
     export IFHOST=http://localhost:8086
-    influx bucket create --host $IFHOST -o ZTI -t $IFTOK —name test1
+    influx bucket create --host $IFHOST -o $IFORG -t $IFTOK —name test1
 
 ## Links
     https://docs.influxdata.com/influxdb/cloud/get-started/setup/?t=influx+CLI
