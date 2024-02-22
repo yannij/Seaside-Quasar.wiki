@@ -13,7 +13,7 @@
     $ vi /etc/grafana/grafana.ini
     root:/etc/grafana# diff grafana.ini grafana.ini-orig 
     49d48
-    < domain = jotz.me
+    < domain = <your-domain>
     58d56
     < root_url = %(protocol)s://%(domain)s:%(http_port)s/grafana
     62d59
