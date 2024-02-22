@@ -21,3 +21,9 @@
 
     - browse to http://<your-domain>/grafana, which redirects to login
     - login with admin/admin, and then set a password when prompted
+    - create an InfluxDB data connection, and set as default
+      - choose query language Flux
+      - http://<your-domain>:8086
+      - Organization: $IFORG
+      - Token: $IFTOK
+    - import a dashboard (.json)
