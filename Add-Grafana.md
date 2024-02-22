@@ -18,3 +18,6 @@
     < root_url = %(protocol)s://%(domain)s:%(http_port)s/grafana
     62d59
     < serve_from_sub_path = true
+
+    - browse to http://<your-domain>/grafana, which redirects to login
+    - login with admin/admin, and then set a password when prompted
