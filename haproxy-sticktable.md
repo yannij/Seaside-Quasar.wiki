@@ -17,3 +17,6 @@ That header is passed to haproxy through configuration to pull it out of the res
       stick-table type string size 5000k expire 30m
       stick on urlp(_s)
       stick store-response res.fhdr(Ssid)
+
+### Sequence Diagram
+![image](https://github.com/yannij/Seaside-Quasar/assets/12106900/cf62eb2f-23e0-4f94-a3d1-2872b6fef7e2)
