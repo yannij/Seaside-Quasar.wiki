@@ -19,4 +19,5 @@ That header is passed to haproxy through configuration to pull it out of the res
       stick store-response res.fhdr(Ssid)
 
 ### Sequence Diagram
-![image](https://github.com/yannij/Seaside-Quasar/assets/12106900/cf62eb2f-23e0-4f94-a3d1-2872b6fef7e2)
+![image](https://github.com/yannij/Seaside-Quasar/assets/12106900/1fc7f710-852b-49ae-b1cc-8b1bf8308cb3)
+
