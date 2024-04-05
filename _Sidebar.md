@@ -1,3 +1,5 @@
+- Build
+  - [[MyApp Build]]
 - Deploy to cloud host
   - [[Deploy Overview]]
   - [[Add Debian Linux]]
