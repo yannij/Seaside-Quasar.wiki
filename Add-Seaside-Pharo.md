@@ -1,4 +1,6 @@
 ## Copy files
+Use "scp" to transfer files from development machine (i.e. home desktop) to control machine running on cloud provider.
+
 Transfer the following directories and files:
 
     app/ansible
@@ -7,4 +9,4 @@ Transfer the following directories and files:
     app/pharo
     app/scripts
 
-Login as dev1, “sudo su - app”, to become app user.
+To further configure the files, login as dev1, “sudo su - app”, to become app user.
