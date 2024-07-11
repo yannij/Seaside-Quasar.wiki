@@ -1,3 +1,3 @@
 Welcome to the Seaside-Quasar wiki!
 
-See the sidebar for links to build and deploy documentation.
+See the sidebar (table of contents) for links to build and deploy documentation.
